@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi all, I'm hughesjeremiah ✌️
 
-<!--
-**hughesjeremiah/hughesjeremiah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer who big on anime
 
-Here are some ideas to get you started:
+> Hey ⚡ Full-stack engineer • TypeScript, React & Node.js • native Dutch, learning Ukrainian • birdwatching & thrifting 🎯
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ I learned Git before I learned HTML.
+- Never far from painting
+- Will happily debate editor themes
+- open source
+- side projects
+- developer tooling
+- 🗣️ Speaks Croatian, Czech & a bit of Finnish
+- 🌱 Learning Finnish and German
